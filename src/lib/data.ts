@@ -145,7 +145,7 @@ export const experiences = [
   {
     role: "Full Stack Developer",
     company: "Bheemverse Innovation Pvt Ltd",
-    period: "2025 - 2026",
+    period: "May 2025 - Sept 2026",
     description: "Worked as a Full Stack Developer at an AI product company, contributing to the development and maintenance of AI-powered web and mobile applications. Collaborated with cross-functional teams to deliver scalable, secure, and high-quality software solutions.",
     responsibilities: [
       "Developed and maintained AI-powered web and mobile applications using React, Node.js, and PostgreSQL",
@@ -157,7 +157,7 @@ export const experiences = [
   {
     role: "Frontend Developer",
     company: "Pinnet Infosultions Pvt Ltd",
-    period: "2023 - 2025",
+    period: "Dec 2023 - May 2025",
     description: "Worked as a Frontend Developer, responsible for building responsive, pixel-perfect user interfaces using React.js. Translated design mockups into reusable UI components and integrated RESTful APIs.",
     responsibilities: [
       "Built responsive, pixel-perfect user interfaces using React.js and translated design mockups into reusable UI components",
@@ -170,7 +170,7 @@ export const experiences = [
   {
     role: "MERN Stack Intern",
     company: "Luminar Technolab",
-    period: "2022 - 2023",
+    period: "Sept 2022 - Apr 2023",
     description: "Completed an intensive MERN Stack internship program, gaining hands-on experience in building full-stack web applications using MongoDB, Express.js, React.js, and Node.js.",
     responsibilities: [
       "Built full-stack web applications using MongoDB, Express.js, React.js, and Node.js",

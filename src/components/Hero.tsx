@@ -4,7 +4,6 @@ import { motion } from "framer-motion"
 import { Mail, MapPin, Github, Linkedin, Code2, ArrowRight, Sparkles, Copy, Check, Download } from "lucide-react"
 import { personalInfo } from "@/lib/data"
 import { useEffect, useState } from "react"
-import DottedWaves from "@/components/DottedWaves"
 
 const GREETING = "Hello, I'm"
 const FULL_NAME = personalInfo.name
@@ -103,12 +102,11 @@ export default function Hero() {
 
   return (
     <section id="hero" className="relative min-h-[100dvh] flex items-center overflow-hidden bg-[#08090B]">
-      {/* depth + warm dotted wavy lines */}
+      {/* depth — static background layers */}
       <div className="absolute inset-0">
         <div className="absolute inset-0 bg-gradient-to-b from-[#08090B] via-[#0B0D0F] to-[#08090B]" />
-        <DottedWaves className="opacity-50" />
-        <div className="aurora aurora-ember top-[-14%] left-[-12%]" style={{ animation: "aurora 16s ease-in-out infinite" }} />
-        <div className="aurora aurora-amber top-[8%] right-[-16%]" style={{ animation: "aurora 18s ease-in-out infinite reverse" }} />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_55%_at_18%_20%,rgba(255,106,0,0.07),transparent_65%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_55%_50%_at_85%_30%,rgba(255,138,53,0.05),transparent_65%)]" />
         <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent" />
         <div className="absolute inset-0 vignette pointer-events-none" />
       </div>
