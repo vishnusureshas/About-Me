@@ -90,11 +90,11 @@ export default function Hero() {
   }
 
   const downloadCV = () => {
-    // Serves the byte-identical copy of the original `src/cv/Vishnu AS.pdf`
+    // Serves the byte-identical copy of `src/cv/Vishnu.AS.Dev.pdf`
     // (Next.js can only serve files from `public/`), saved under the original name.
     const a = document.createElement("a")
-    a.href = "/cv/Vishnu-AS-CV.pdf"
-    a.download = "Vishnu AS.pdf"
+    a.href = "/cv/Vishnu.AS.Dev.pdf"
+    a.download = "Vishnu.AS.Dev.pdf"
     document.body.appendChild(a)
     a.click()
     a.remove()
@@ -133,14 +133,6 @@ export default function Hero() {
                 <div className="relative rounded-[1.2rem] overflow-hidden bg-gradient-to-br from-[#1A1C1F] to-[#0C0D0F] border border-[#25272A]">
                   <div className="relative aspect-[4/4.4]">
                     <img src="/profile.jpeg" alt={personalInfo.name} className="w-full h-full object-cover" loading="eager" decoding="async" />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#08090B]/90 via-[#08090B]/20 to-[#FF6A00]/10" />
-                    <div className="absolute inset-x-0 bottom-0 p-4 pt-10">
-                      <p className="font-serif text-lg font-bold leading-tight text-[#F5F3F0] drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]">{personalInfo.name}</p>
-                      <p className="mt-0.5 text-[13px] font-medium text-[#FF8A35] drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)]">{personalInfo.title}</p>
-                      <p className="mt-1.5 inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-black/45 px-2.5 py-1 text-[11px] text-[#F5F3F0]/75 backdrop-blur-md">
-                        <MapPin className="h-3 w-3 text-[#FF8A35]" /> Calicut, Kerala
-                      </p>
-                    </div>
                   </div>
                 </div>
               </div>
