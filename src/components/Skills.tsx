@@ -75,8 +75,8 @@ function SkillTileIcon({ skill, src, Fallback }: { skill: string; src?: string; 
       />
     )
   }
-  if (Fallback) return <Fallback className="w-6 h-6 text-white/85" />
-  return <span className="font-space font-bold text-[11px] text-white/85">{skill.slice(0, 2).toUpperCase()}</span>
+  if (Fallback) return <Fallback className="w-6 h-6 text-[#F5F3F0]/80" />
+  return <span className="font-serif font-bold text-[11px] text-[#F5F3F0]/80">{skill.slice(0, 2).toUpperCase()}</span>
 }
 
 // Conceptual topics with no brand logo -> meaningful Lucide fallback
@@ -93,10 +93,10 @@ const fallbackIcon: Record<string, React.ElementType> = {
 
 export default function Skills() {
   return (
-    <section className="relative py-20 sm:py-28 overflow-hidden bg-[#060913]" id="skills">
-      <DottedWaves className="opacity-30" />
-      <div className="absolute top-20 left-[8%] w-96 h-96 bg-cyan-500/[0.07] blur-[90px] rounded-full pointer-events-none" />
-      <div className="absolute bottom-10 right-[5%] w-96 h-96 bg-violet-600/[0.08] blur-[90px] rounded-full pointer-events-none" />
+    <section className="relative py-20 sm:py-28 overflow-hidden bg-[#08090B]" id="skills">
+      <DottedWaves className="opacity-25" />
+      <div className="absolute top-20 left-[8%] w-96 h-96 bg-[#FF6A00]/[0.06] blur-[90px] rounded-full pointer-events-none" />
+      <div className="absolute bottom-10 right-[5%] w-96 h-96 bg-[#FF8A35]/[0.06] blur-[90px] rounded-full pointer-events-none" />
 
       <div className="container mx-auto px-6 relative">
         <SectionHeading
@@ -120,23 +120,22 @@ export default function Skills() {
                 whileHover={{ y: -7 }}
                 className="group relative rounded-[26px] opaque-glass protrude p-6 sm:p-7 overflow-hidden"
               >
-                <div className={`absolute inset-0 bg-gradient-to-br ${category.color} opacity-[0.08] group-hover:opacity-[0.14] transition-opacity duration-500`} />
-                <div className={`absolute -top-20 -right-20 w-52 h-52 bg-gradient-to-br ${category.color} opacity-[0.18] blur-3xl rounded-full pointer-events-none group-hover:opacity-[0.28] transition-opacity duration-500`} />
+                <div className={`absolute inset-0 bg-gradient-to-br ${category.color} opacity-[0.05] group-hover:opacity-[0.09] transition-opacity duration-500`} />
+                <div className={`absolute -top-20 -right-20 w-52 h-52 bg-gradient-to-br ${category.color} opacity-[0.12] blur-3xl rounded-full pointer-events-none group-hover:opacity-[0.18] transition-opacity duration-500`} />
                 <div className={`absolute inset-x-10 top-0 h-[2px] bg-gradient-to-r ${category.color} opacity-80`} />
 
                 <div className="relative">
                   <div className="flex items-center gap-3.5">
-                    <span className={`relative w-12 h-12 rounded-2xl bg-gradient-to-br ${category.color} grid place-items-center shadow-[0_10px_28px_rgba(0,0,0,0.4)] border border-white/25 group-hover:scale-110 group-hover:-rotate-6 transition-transform duration-300`}>
-                      <Icon className="w-5 h-5 text-white" />
-                      <span className={`absolute inset-0 rounded-2xl bg-gradient-to-br ${category.color} blur-lg opacity-40 -z-10`} />
+                    <span className={`relative w-12 h-12 rounded-2xl bg-gradient-to-br ${category.color} grid place-items-center shadow-[0_10px_28px_rgba(255,106,0,0.16)] border border-[#FF8A35]/30 group-hover:scale-110 group-hover:-rotate-6 transition-transform duration-300`}>
+                      <Icon className="w-5 h-5 text-[#0B0B0C]" />
                     </span>
                     <div className="flex-1">
-                      <h3 className="font-space font-bold text-[17px] text-white tracking-tight">{category.title}</h3>
-                      <p className="text-[11px] font-jetbrains tracking-[0.12em] uppercase text-muted-foreground mt-0.5">
+                      <h3 className="font-serif font-bold text-[17px] text-[#F5F3F0] tracking-tight">{category.title}</h3>
+                      <p className="text-[11px] font-medium tracking-[0.12em] uppercase text-[#929397] mt-0.5">
                         {category.skills.length} technologies
                       </p>
                     </div>
-                    <span className="font-space font-bold text-2xl text-white/[0.08] group-hover:text-white/[0.16] transition-colors">
+                    <span className="font-serif font-bold text-2xl text-[#F5F3F0]/[0.08] group-hover:text-[#F5F3F0]/[0.16] transition-colors">
                       {String(index + 1).padStart(2, "0")}
                     </span>
                   </div>
@@ -150,13 +149,13 @@ export default function Skills() {
                         <div
                           key={skill}
                           title={skill}
-                          className="group/tile relative rounded-2xl bg-white/[0.03] border border-white/[0.08] hover:border-white/20 px-2 py-3.5 flex flex-col items-center gap-2.5 hover:bg-white/[0.06] hover:-translate-y-1 hover:shadow-[0_10px_28px_rgba(0,0,0,0.4),0_0_20px_rgba(0,212,255,0.15)] transition-all duration-300 cursor-default overflow-hidden"
+                          className="group/tile relative rounded-2xl bg-[#0E1012]/70 border border-[#25272A] hover:border-[#FF6A00]/35 px-2 py-3.5 flex flex-col items-center gap-2.5 hover:bg-[#16181B] hover:-translate-y-1 hover:shadow-[0_10px_28px_rgba(0,0,0,0.4),0_0_20px_rgba(255,106,0,0.10)] transition-all duration-300 cursor-default overflow-hidden"
                         >
                           <span className={`absolute inset-x-6 top-0 h-px bg-gradient-to-r ${category.color} opacity-0 group-hover/tile:opacity-100 transition-opacity`} />
-                          <span className="w-12 h-12 rounded-xl bg-white/[0.06] border border-white/10 grid place-items-center shadow-inner group-hover/tile:scale-110 transition-transform duration-300">
+                          <span className="w-12 h-12 rounded-xl bg-white/[0.04] border border-[#25272A] grid place-items-center shadow-inner group-hover/tile:scale-110 transition-transform duration-300">
                             <SkillTileIcon skill={skill} src={src} Fallback={Fallback} />
                           </span>
-                          <span className="text-[11px] leading-tight font-medium text-white/75 group-hover/tile:text-white text-center w-full">
+                          <span className="text-[11px] leading-tight font-medium text-[#929397] group-hover/tile:text-[#F5F3F0] text-center w-full">
                             {skill}
                           </span>
                         </div>
@@ -170,8 +169,8 @@ export default function Skills() {
         </div>
 
         <motion.div initial={{ opacity: 0 }} whileInView={{ opacity: 1 }} viewport={{ once: true }} className="mt-10 flex justify-center">
-          <p className="inline-flex items-center gap-3 text-xs font-jetbrains tracking-wide text-muted-foreground px-5 py-2.5 rounded-full bg-white/[0.03] border border-white/10 backdrop-blur">
-            <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse shadow-[0_0_10px_rgba(16,185,129,0.9)]" />
+          <p className="inline-flex items-center gap-3 text-xs font-medium tracking-wide text-[#929397] px-5 py-2.5 rounded-full bg-[#121416]/70 border border-[#25272A] backdrop-blur">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#FF6A00] animate-pulse shadow-[0_0_10px_rgba(255,106,0,0.7)]" />
             Always exploring • System design • Cloud • AI-driven development
           </p>
         </motion.div>

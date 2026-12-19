@@ -29,11 +29,11 @@ function DottedLine({ d, color, glow, width = 1440 }: { d: string; color: string
 
 export default function DottedWaves({ className = "" }: { className?: string }) {
   const waves = [
-    { y: 120, amp: 46, c1: "#00d4ff", g1: "rgba(0,212,255,0.8)", o: 0.9, w: 1 },
-    { y: 210, amp: 62, c1: "#7b2ff7", g1: "rgba(123,47,247,0.8)", o: 0.7, w: 2 },
-    { y: 300, amp: 40, c1: "#ff4a95", g1: "rgba(255,74,149,0.8)", o: 0.75, w: 1.5 },
-    { y: 390, amp: 58, c1: "#00ffb2", g1: "rgba(0,255,178,0.7)", o: 0.55, w: 2.4 },
-    { y: 480, amp: 44, c1: "#00d4ff", g1: "rgba(0,212,255,0.7)", o: 0.5, w: 3 },
+    { y: 120, amp: 46, c1: "#FF6A00", g1: "rgba(255,106,0,0.7)", o: 0.85, w: 1 },
+    { y: 210, amp: 62, c1: "#FF8A35", g1: "rgba(255,138,53,0.7)", o: 0.65, w: 2 },
+    { y: 300, amp: 40, c1: "#C24E00", g1: "rgba(194,78,0,0.6)", o: 0.7, w: 1.5 },
+    { y: 390, amp: 58, c1: "#FFB067", g1: "rgba(255,176,103,0.6)", o: 0.5, w: 2.4 },
+    { y: 480, amp: 44, c1: "#FF6A00", g1: "rgba(255,106,0,0.6)", o: 0.45, w: 3 },
   ]
   return (
     <div className={`pointer-events-none absolute inset-0 overflow-hidden ${className}`} aria-hidden="true">

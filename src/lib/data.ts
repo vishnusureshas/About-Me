@@ -25,37 +25,37 @@ export const skillCategories = [
   {
     title: "Languages",
     skills: ["JavaScript", "TypeScript", "HTML5", "CSS3", "C"],
-    color: "from-blue-500 to-cyan-500",
+    color: "from-[#FF6A00] to-[#FF8A35]",
   },
   {
     title: "Frontend",
     skills: ["React", "Next.js", "Tailwind CSS", "Bootstrap", "Redux", "Context API", "EJS"],
-    color: "from-purple-500 to-pink-500",
+    color: "from-[#FF8A35] to-[#FFB067]",
   },
   {
     title: "Mobile",
     skills: ["React Native", "Expo"],
-    color: "from-teal-500 to-emerald-500",
+    color: "from-[#FF6A00] to-[#FF9A4D]",
   },
   {
     title: "Backend",
     skills: ["Node.js", "Express.js", "Prisma", "Socket.io", "REST APIs", "OOPs", "MVC", "Repository Architecture"],
-    color: "from-green-500 to-emerald-500",
+    color: "from-[#E85D00] to-[#FF8A35]",
   },
   {
     title: "Databases",
     skills: ["PostgreSQL", "MongoDB", "MySQL", "SQLite", "Firebase", "Supabase", "Redis"],
-    color: "from-orange-500 to-amber-500",
+    color: "from-[#FF7A1A] to-[#FFB067]",
   },
   {
     title: "Cloud & DevOps",
     skills: ["AWS", "EC2", "S3 Bucket", "Cloudinary", "Docker", "Nginx", "Vercel", "Netlify", "CI/CD Pipelines"],
-    color: "from-red-500 to-rose-500",
+    color: "from-[#FF6A00] to-[#FF8A35]",
   },
   {
     title: "Testing & Tools",
     skills: ["Jest", "Git", "GitHub", "Postman", "Swagger", "Figma"],
-    color: "from-indigo-500 to-violet-500",
+    color: "from-[#FF8A35] to-[#FFC48A]",
   },
 ]
 
@@ -80,25 +80,25 @@ export const miniProjects = [
     title: "LMS Platform",
     description: "Learning Management System with course creation, student enrollment, progress tracking, and assessment features",
     icon: "BookOpen",
-    color: "from-purple-500 to-pink-500",
+    color: "from-[#FF6A00] to-[#FF8A35]",
   },
   {
     title: "AI Chat Application",
     description: "AI-powered real-time chat application with WebSocket integration and intelligent response system",
     icon: "Bot",
-    color: "from-blue-500 to-cyan-500",
+    color: "from-[#FF8A35] to-[#FFB067]",
   },
   {
     title: "E-Commerce Store",
     description: "Full-featured e-commerce platform with product management, cart, payments, and order tracking",
     icon: "ShoppingCart",
-    color: "from-orange-500 to-amber-500",
+    color: "from-[#E85D00] to-[#FF8A35]",
   },
   {
     title: "Portfolio Website",
     description: "Responsive personal portfolio built with Next.js, Tailwind CSS, and Framer Motion animations",
     icon: "Globe",
-    color: "from-indigo-500 to-violet-500",
+    color: "from-[#FF7A1A] to-[#FFB067]",
   },
 ]
 

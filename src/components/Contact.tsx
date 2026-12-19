@@ -11,7 +11,7 @@ const API_URL = RAW_API_URL.replace(/\/+$/, "")
 type FormStatus = "idle" | "loading" | "success" | "error"
 
 const inputCls =
-  "w-full px-4 py-3.5 rounded-2xl bg-[#0a0f1e]/80 border border-white/10 text-white placeholder:text-muted-foreground/50 focus:outline-none focus:border-cyan-300/50 focus:ring-2 focus:ring-cyan-400/20 focus:bg-[#0b1226] transition-all text-sm shadow-inner"
+  "w-full px-4 py-3.5 rounded-2xl bg-[#0E1012]/90 border border-[#25272A] text-[#F5F3F0] placeholder:text-[#66686C] focus:outline-none focus:border-[#FF6A00]/60 focus:ring-2 focus:ring-[#FF6A00]/15 focus:bg-[#121416] transition-all text-sm shadow-inner"
 
 export default function Contact() {
   const [name, setName] = useState("")
@@ -133,8 +133,8 @@ export default function Contact() {
   }
 
   return (
-    <section className="relative py-20 sm:py-28 bg-[#05070f] overflow-hidden" id="contact">
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[760px] h-[300px] bg-gradient-to-r from-cyan-500/10 via-violet-600/10 to-pink-500/10 blur-[80px] rounded-full pointer-events-none" />
+    <section className="relative py-20 sm:py-28 bg-[#08090B] overflow-hidden" id="contact">
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[760px] h-[300px] bg-gradient-to-r from-[#FF6A00]/10 via-[#FF8A35]/[0.07] to-transparent blur-[80px] rounded-full pointer-events-none" />
       <div className="absolute inset-0 animated-grid opacity-20 pointer-events-none" />
 
       <div className="container mx-auto px-6 relative">
@@ -154,68 +154,68 @@ export default function Contact() {
             transition={{ duration: 0.6 }}
             className="opaque-glass protrude relative rounded-[30px] overflow-hidden p-7 sm:p-9 flex flex-col"
           >
-            <div className="absolute inset-x-12 top-0 h-[2px] bg-gradient-to-r from-cyan-400 via-violet-500 to-pink-500 opacity-80" />
-            <div className="absolute -top-24 -right-24 w-72 h-72 bg-cyan-500/12 blur-[70px] rounded-full pointer-events-none" />
-            <div className="absolute -bottom-24 -left-16 w-72 h-72 bg-violet-600/12 blur-[70px] rounded-full pointer-events-none" />
+            <div className="absolute inset-x-12 top-0 h-[2px] bg-gradient-to-r from-[#FF6A00] via-[#FF8A35] to-transparent opacity-80" />
+            <div className="absolute -top-24 -right-24 w-72 h-72 bg-[#FF6A00]/10 blur-[70px] rounded-full pointer-events-none" />
+            <div className="absolute -bottom-24 -left-16 w-72 h-72 bg-[#FF8A35]/10 blur-[70px] rounded-full pointer-events-none" />
 
             <div className="relative flex items-center gap-3">
-              <span className="w-11 h-11 rounded-2xl bg-gradient-to-br from-cyan-400 to-violet-600 grid place-items-center border border-white/20 shadow-[0_10px_28px_rgba(0,212,255,0.3)]">
-                <Mail className="w-5 h-5 text-white" />
+              <span className="w-11 h-11 rounded-2xl bg-gradient-to-br from-[#FF6A00] to-[#C24E00] grid place-items-center border border-[#FF8A35]/30 shadow-[0_10px_28px_rgba(255,106,0,0.22)]">
+                <Mail className="w-5 h-5 text-[#0B0B0C]" />
               </span>
               <div>
-                <h3 className="font-space font-bold text-xl tracking-tight text-white">Contact information</h3>
-                <p className="text-sm text-muted-foreground">Responsive • Remote-friendly • Open to work</p>
+                <h3 className="font-serif font-bold text-xl tracking-tight text-[#F5F3F0]">Contact information</h3>
+                <p className="text-sm text-[#929397]">Responsive • Remote-friendly • Open to work</p>
               </div>
             </div>
 
             <div className="relative mt-7 space-y-3.5">
-              <a href={`mailto:${personalInfo.email}`} className="group flex items-center gap-4 p-4 rounded-2xl bg-gradient-to-b from-white/[0.06] to-white/[0.02] border border-white/10 hover:border-cyan-300/30 hover:shadow-[0_0_28px_rgba(0,212,255,0.18)] transition-all focus-ring">
-                <span className="w-12 h-12 rounded-xl bg-cyan-400/15 border border-cyan-300/20 grid place-items-center flex-shrink-0 group-hover:scale-105 transition-transform">
-                  <Mail className="w-5 h-5 text-cyan-200" />
+              <a href={`mailto:${personalInfo.email}`} className="group flex items-center gap-4 p-4 rounded-2xl bg-gradient-to-b from-white/[0.045] to-white/[0.015] border border-[#25272A] hover:border-[#FF6A00]/35 hover:shadow-[0_0_28px_rgba(255,106,0,0.12)] transition-all focus-ring">
+                <span className="w-12 h-12 rounded-xl bg-[#FF6A00]/10 border border-[#FF6A00]/25 grid place-items-center flex-shrink-0 group-hover:scale-105 transition-transform">
+                  <Mail className="w-5 h-5 text-[#FF8A35]" />
                 </span>
                 <span className="min-w-0">
-                  <span className="block text-[11px] font-jetbrains tracking-[0.16em] uppercase text-muted-foreground">Email me at</span>
-                  <span className="block text-[14px] font-semibold text-white break-all">{personalInfo.email}</span>
+                  <span className="block text-[11px] font-medium tracking-[0.16em] uppercase text-[#929397]">Email me at</span>
+                  <span className="block text-[14px] font-semibold text-[#F5F3F0] break-all">{personalInfo.email}</span>
                 </span>
               </a>
 
-              <div className="flex items-center gap-4 p-4 rounded-2xl bg-white/[0.03] border border-white/10">
-                <span className="w-12 h-12 rounded-xl bg-violet-500/15 border border-violet-400/20 grid place-items-center flex-shrink-0">
-                  <MapPin className="w-5 h-5 text-violet-200" />
+              <div className="flex items-center gap-4 p-4 rounded-2xl bg-white/[0.02] border border-[#25272A]">
+                <span className="w-12 h-12 rounded-xl bg-[#FF8A35]/10 border border-[#FF8A35]/20 grid place-items-center flex-shrink-0">
+                  <MapPin className="w-5 h-5 text-[#FF8A35]" />
                 </span>
                 <span className="min-w-0">
-                  <span className="block text-[11px] font-jetbrains tracking-[0.16em] uppercase text-muted-foreground">Based in</span>
-                  <span className="block text-[14px] font-semibold text-white">{personalInfo.location}</span>
+                  <span className="block text-[11px] font-medium tracking-[0.16em] uppercase text-[#929397]">Based in</span>
+                  <span className="block text-[14px] font-semibold text-[#F5F3F0]">{personalInfo.location}</span>
                 </span>
-                <span className="ml-auto hidden sm:inline-flex items-center gap-1.5 text-[11px] font-jetbrains px-2.5 py-1 rounded-full bg-emerald-400/10 border border-emerald-300/20 text-emerald-200">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-300 animate-pulse" /> IST
+                <span className="ml-auto hidden sm:inline-flex items-center gap-1.5 text-[11px] font-medium px-2.5 py-1 rounded-full bg-[#FF6A00]/10 border border-[#FF6A00]/25 text-[#FF8A35]">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#FF8A35] animate-pulse" /> IST
                 </span>
               </div>
 
               <div className="grid grid-cols-2 gap-3">
-                <div className="rounded-2xl border border-white/10 bg-white/[0.02] p-4 text-center">
-                  <Clock3 className="w-4 h-4 mx-auto text-cyan-300" />
-                  <p className="mt-1.5 text-xs font-semibold text-white">24h reply</p>
-                  <p className="text-[11px] text-muted-foreground">Fast response</p>
+                <div className="rounded-2xl border border-[#25272A] bg-white/[0.02] p-4 text-center">
+                  <Clock3 className="w-4 h-4 mx-auto text-[#FF8A35]" />
+                  <p className="mt-1.5 text-xs font-semibold text-[#F5F3F0]">24h reply</p>
+                  <p className="text-[11px] text-[#929397]">Fast response</p>
                 </div>
-                <div className="rounded-2xl border border-white/10 bg-white/[0.02] p-4 text-center">
-                  <ShieldCheck className="w-4 h-4 mx-auto text-emerald-300" />
-                  <p className="mt-1.5 text-xs font-semibold text-white">No spam</p>
-                  <p className="text-[11px] text-muted-foreground">Respect inbox</p>
+                <div className="rounded-2xl border border-[#25272A] bg-white/[0.02] p-4 text-center">
+                  <ShieldCheck className="w-4 h-4 mx-auto text-[#FF8A35]" />
+                  <p className="mt-1.5 text-xs font-semibold text-[#F5F3F0]">No spam</p>
+                  <p className="text-[11px] text-[#929397]">Respect inbox</p>
                 </div>
               </div>
             </div>
 
-            <div className="relative mt-7 pt-6 border-t border-white/[0.08]">
-              <p className="text-[11px] font-jetbrains tracking-[0.2em] uppercase text-muted-foreground mb-3">Connect elsewhere</p>
+            <div className="relative mt-7 pt-6 border-t border-[#25272A]">
+              <p className="text-[11px] font-medium tracking-[0.2em] uppercase text-[#929397] mb-3">Connect elsewhere</p>
               <div className="flex gap-2.5">
                 {[
                   { icon: Github, link: personalInfo.social.github, label: "GitHub" },
                   { icon: Linkedin, link: personalInfo.social.linkedin, label: "LinkedIn" },
                   { icon: Code2, link: personalInfo.social.leetcode, label: "LeetCode" },
                 ].map(({ icon: Icon, link, label }) => (
-                  <a key={label} href={link} target="_blank" rel="noopener noreferrer" aria-label={label} className="illum-tile w-12 h-12 rounded-2xl grid place-items-center focus-ring">
-                    <Icon className="w-5 h-5 text-white" />
+                  <a key={label} href={link} target="_blank" rel="noopener noreferrer" aria-label={label} className="illum-tile group w-12 h-12 rounded-2xl grid place-items-center focus-ring">
+                    <Icon className="w-5 h-5 text-[#929397] group-hover:text-[#FF8A35] transition-colors" />
                   </a>
                 ))}
               </div>
@@ -229,35 +229,35 @@ export default function Contact() {
             transition={{ duration: 0.6 }}
             className="opaque-glass protrude rounded-[30px] p-6 sm:p-9 relative overflow-hidden"
           >
-            <div className="absolute inset-x-12 top-0 h-[2px] bg-gradient-to-r from-pink-500 via-violet-500 to-cyan-400 opacity-80" />
-            <div className="absolute -bottom-24 -right-24 w-80 h-80 bg-fuchsia-600/10 blur-[70px] rounded-full pointer-events-none" />
+            <div className="absolute inset-x-12 top-0 h-[2px] bg-gradient-to-r from-transparent via-[#FF8A35] to-[#FF6A00] opacity-80" />
+            <div className="absolute -bottom-24 -right-24 w-80 h-80 bg-[#FF6A00]/10 blur-[70px] rounded-full pointer-events-none" />
             <div className="relative flex items-start justify-between gap-4 mb-6">
               <div>
-                <h3 className="font-space font-bold text-xl tracking-tight text-white">Send a message</h3>
-                <p className="text-sm text-muted-foreground mt-1">Tell me about your project, timeline and goals.</p>
+                <h3 className="font-serif font-bold text-xl tracking-tight text-[#F5F3F0]">Send a message</h3>
+                <p className="text-sm text-[#929397] mt-1">Tell me about your project, timeline and goals.</p>
               </div>
-              <span className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-400/10 border border-emerald-300/20 text-xs font-jetbrains text-emerald-200">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-300 animate-pulse" /> Secure
+              <span className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#FF6A00]/10 border border-[#FF6A00]/25 text-xs font-medium text-[#FF8A35]">
+                <span className="w-1.5 h-1.5 rounded-full bg-[#FF8A35] animate-pulse" /> Secure
               </span>
             </div>
 
             <form className="space-y-4 relative" onSubmit={handleSubmit} noValidate>
               <div className="grid sm:grid-cols-2 gap-4">
                 <label className="block">
-                  <span className="block text-[11px] font-jetbrains tracking-[0.14em] uppercase text-muted-foreground mb-2">Your name *</span>
+                  <span className="block text-[11px] font-medium tracking-[0.14em] uppercase text-[#929397] mb-2">Your name *</span>
                   <input placeholder="Jane Doe" value={name} onChange={(e) => setName(e.target.value)} className={inputCls} autoComplete="name" />
                 </label>
                 <label className="block">
-                  <span className="block text-[11px] font-jetbrains tracking-[0.14em] uppercase text-muted-foreground mb-2">Email *</span>
+                  <span className="block text-[11px] font-medium tracking-[0.14em] uppercase text-[#929397] mb-2">Email *</span>
                   <input type="email" placeholder="jane@company.com" value={email} onChange={(e) => setEmail(e.target.value)} className={inputCls} autoComplete="email" />
                 </label>
               </div>
               <label className="block">
-                <span className="block text-[11px] font-jetbrains tracking-[0.14em] uppercase text-muted-foreground mb-2">Subject</span>
+                <span className="block text-[11px] font-medium tracking-[0.14em] uppercase text-[#929397] mb-2">Subject</span>
                 <input placeholder="Project inquiry, collaboration, hiring..." value={subject} onChange={(e) => setSubject(e.target.value)} className={inputCls} />
               </label>
               <label className="block">
-                <span className="block text-[11px] font-jetbrains tracking-[0.14em] uppercase text-muted-foreground mb-2">Message *</span>
+                <span className="block text-[11px] font-medium tracking-[0.14em] uppercase text-[#929397] mb-2">Message *</span>
                 <textarea placeholder="Share timeline, budget range, and what success looks like..." rows={5} value={message} onChange={(e) => setMessage(e.target.value)} className={`${inputCls} resize-none leading-relaxed`} />
               </label>
 
@@ -278,7 +278,7 @@ export default function Contact() {
                 disabled={status === "loading"}
                 whileHover={status === "loading" ? undefined : { scale: 1.01 }}
                 whileTap={status === "loading" ? undefined : { scale: 0.99 }}
-                className="neon-btn shimmer w-full inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full bg-gradient-to-r from-cyan-500 via-violet-600 to-fuchsia-600 text-white font-semibold shadow-[0_12px_40px_rgba(123,47,247,0.35)] transition-all disabled:opacity-60 disabled:cursor-not-allowed focus-ring"
+                className="neon-btn shimmer w-full inline-flex items-center justify-center gap-2 px-6 py-4 rounded-full bg-gradient-to-r from-[#FF6A00] to-[#FF8A35] text-[#0B0B0C] font-semibold shadow-[0_12px_40px_rgba(255,106,0,0.22)] transition-all disabled:opacity-60 disabled:cursor-not-allowed focus-ring"
               >
                 {status === "loading" ? <><Loader2 className="w-4 h-4 animate-spin" /> {slowSend ? "Waking server, almost there..." : "Sending securely..."}</> : <><Send className="w-4 h-4" /> Send message</>}
               </motion.button>
@@ -310,10 +310,10 @@ export default function Contact() {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
-              className="absolute inset-0 bg-[#04060d]/80 backdrop-blur-md cursor-default"
+              className="absolute inset-0 bg-[#050506]/85 backdrop-blur-md cursor-default"
             />
             <div className="absolute inset-0 pointer-events-none overflow-hidden">
-              <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[520px] h-[380px] bg-gradient-to-r from-cyan-500/20 via-violet-600/20 to-pink-500/20 blur-[90px] rounded-full" />
+              <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[520px] h-[380px] bg-gradient-to-r from-[#FF6A00]/20 via-[#FF8A35]/10 to-transparent blur-[90px] rounded-full" />
             </div>
 
             {/* Card */}
@@ -322,21 +322,21 @@ export default function Contact() {
               animate={{ opacity: 1, scale: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.92, y: 16 }}
               transition={{ type: "spring", stiffness: 320, damping: 26 }}
-              className="relative w-full max-w-md overflow-hidden rounded-[28px] border border-white/12 bg-[#0a0f1e]/95 shadow-[0_32px_100px_rgba(0,0,0,0.6),0_0_60px_rgba(0,212,255,0.12)] backdrop-blur-xl"
+              className="relative w-full max-w-md overflow-hidden rounded-[28px] border border-[#25272A] bg-[#121416]/95 shadow-[0_32px_100px_rgba(0,0,0,0.65),0_0_60px_rgba(255,106,0,0.10)] backdrop-blur-xl"
             >
-              <div className="absolute inset-x-10 top-0 h-[3px] rounded-full bg-gradient-to-r from-cyan-400 via-violet-500 to-pink-500" />
-              <div className="absolute -top-20 -left-20 w-56 h-56 bg-cyan-500/15 blur-[60px] rounded-full pointer-events-none" />
-              <div className="absolute -bottom-20 -right-20 w-56 h-56 bg-fuchsia-600/15 blur-[60px] rounded-full pointer-events-none" />
+              <div className="absolute inset-x-10 top-0 h-[3px] rounded-full bg-gradient-to-r from-[#FF6A00] via-[#FF8A35] to-[#FFB067]" />
+              <div className="absolute -top-20 -left-20 w-56 h-56 bg-[#FF6A00]/12 blur-[60px] rounded-full pointer-events-none" />
+              <div className="absolute -bottom-20 -right-20 w-56 h-56 bg-[#FF8A35]/10 blur-[60px] rounded-full pointer-events-none" />
 
               {/* Confetti sparkles */}
               <div className="absolute inset-0 pointer-events-none" aria-hidden="true">
                 {[
-                  { left: "12%", top: "18%", delay: 0, size: 14, color: "text-cyan-300" },
-                  { left: "84%", top: "22%", delay: 0.15, size: 12, color: "text-pink-300" },
-                  { left: "20%", top: "68%", delay: 0.3, size: 10, color: "text-violet-300" },
-                  { left: "78%", top: "70%", delay: 0.45, size: 14, color: "text-emerald-300" },
-                  { left: "50%", top: "10%", delay: 0.2, size: 10, color: "text-amber-200" },
-                  { left: "66%", top: "38%", delay: 0.35, size: 9, color: "text-cyan-200" },
+                  { left: "12%", top: "18%", delay: 0, size: 14, color: "text-[#FF8A35]" },
+                  { left: "84%", top: "22%", delay: 0.15, size: 12, color: "text-[#FFB067]" },
+                  { left: "20%", top: "68%", delay: 0.3, size: 10, color: "text-[#FF6A00]" },
+                  { left: "78%", top: "70%", delay: 0.45, size: 14, color: "text-[#FF8A35]" },
+                  { left: "50%", top: "10%", delay: 0.2, size: 10, color: "text-[#FFB067]" },
+                  { left: "66%", top: "38%", delay: 0.35, size: 9, color: "text-[#FF6A00]" },
                 ].map((p, i) => (
                   <motion.span
                     key={i}
@@ -355,7 +355,7 @@ export default function Contact() {
                 type="button"
                 onClick={closeSuccessModal}
                 aria-label="Close"
-                className="absolute top-4 right-4 z-10 p-2 rounded-xl bg-white/5 border border-white/10 text-muted-foreground hover:text-white hover:bg-white/10 hover:border-white/20 transition-all focus-ring"
+                className="absolute top-4 right-4 z-10 p-2 rounded-xl bg-white/[0.04] border border-[#25272A] text-[#929397] hover:text-[#F5F3F0] hover:bg-white/[0.07] hover:border-[#FF6A00]/30 transition-all focus-ring"
               >
                 <X className="w-4 h-4" />
               </button>
@@ -366,30 +366,30 @@ export default function Contact() {
                   <motion.div
                     animate={{ scale: [1, 1.12, 1], opacity: [0.5, 0.9, 0.5] }}
                     transition={{ duration: 2.2, repeat: Infinity, ease: "easeInOut" }}
-                    className="absolute -inset-3 rounded-full bg-gradient-to-r from-emerald-400/30 via-cyan-400/30 to-violet-500/30 blur-xl"
+                    className="absolute -inset-3 rounded-full bg-gradient-to-r from-[#FF6A00]/30 via-[#FF8A35]/30 to-[#FFB067]/25 blur-xl"
                     aria-hidden="true"
                   />
                   <motion.div
                     initial={{ scale: 0, rotate: -30 }}
                     animate={{ scale: 1, rotate: 0 }}
                     transition={{ type: "spring", stiffness: 260, damping: 16, delay: 0.1 }}
-                    className="relative w-20 h-20 rounded-full bg-gradient-to-br from-emerald-400 via-teal-500 to-cyan-600 grid place-items-center border border-white/30 shadow-[0_16px_50px_rgba(16,185,129,0.45)]"
+                    className="relative w-20 h-20 rounded-full bg-gradient-to-br from-[#FF6A00] to-[#FF8A35] grid place-items-center border border-[#FFB067]/40 shadow-[0_16px_50px_rgba(255,106,0,0.35)]"
                   >
                     <motion.span
                       initial={{ scale: 0 }}
                       animate={{ scale: 1 }}
                       transition={{ type: "spring", stiffness: 400, damping: 15, delay: 0.3 }}
                     >
-                      <Check className="w-10 h-10 text-white" strokeWidth={3} />
+                      <Check className="w-10 h-10 text-[#0B0B0C]" strokeWidth={3} />
                     </motion.span>
                   </motion.div>
                   <motion.span
                     initial={{ scale: 0, opacity: 0 }}
                     animate={{ scale: 1, opacity: 1 }}
                     transition={{ delay: 0.45, type: "spring", stiffness: 300, damping: 14 }}
-                    className="absolute -top-1 -right-2 w-8 h-8 rounded-2xl bg-gradient-to-br from-pink-500 to-violet-600 grid place-items-center border border-white/25 shadow-lg"
+                    className="absolute -top-1 -right-2 w-8 h-8 rounded-2xl bg-gradient-to-br from-[#FF8A35] to-[#FFB067] grid place-items-center border border-[#FFB067]/40 shadow-lg"
                   >
-                    <PartyPopper className="w-4 h-4 text-white" />
+                    <PartyPopper className="w-4 h-4 text-[#0B0B0C]" />
                   </motion.span>
                 </div>
 
@@ -398,19 +398,19 @@ export default function Contact() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.2, duration: 0.45 }}
                 >
-                  <p className="mt-6 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-400/10 border border-emerald-300/25 text-[11px] font-jetbrains tracking-[0.18em] uppercase text-emerald-200">
-                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-300 animate-pulse" />
+                  <p className="mt-6 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#FF6A00]/10 border border-[#FF6A00]/25 text-[11px] font-medium tracking-[0.18em] uppercase text-[#FF8A35]">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#FF8A35] animate-pulse" />
                     Delivered successfully
                   </p>
-                  <h3 id="contact-success-title" className="mt-4 font-space font-bold text-2xl sm:text-[26px] tracking-tight text-white leading-tight">
+                  <h3 id="contact-success-title" className="mt-4 font-serif font-bold text-2xl sm:text-[26px] tracking-tight text-[#F5F3F0] leading-tight">
                     Thank you{sentName ? `, ${sentName}` : ""}!{" "}
-                    <span className="bg-gradient-to-r from-cyan-300 via-violet-300 to-pink-300 bg-clip-text text-transparent">
+                    <span className="bg-gradient-to-r from-[#FF8A35] via-[#FF6A00] to-[#FFB067] bg-clip-text text-transparent">
                       Message sent.
                     </span>
                   </h3>
-                  <p id="contact-success-desc" className="mt-2.5 text-sm leading-relaxed text-muted-foreground">
+                  <p id="contact-success-desc" className="mt-2.5 text-sm leading-relaxed text-[#929397]">
                     Your message has landed safely in my inbox. I&apos;ll read it carefully
-                    and reply within <span className="text-white font-semibold">24 hours</span>.
+                    and reply within <span className="text-[#F5F3F0] font-semibold">24 hours</span>.
                   </p>
                 </motion.div>
 
@@ -420,22 +420,22 @@ export default function Contact() {
                   transition={{ delay: 0.32, duration: 0.4 }}
                   className="mt-5 grid grid-cols-2 gap-2.5 text-left"
                 >
-                  <div className="flex items-center gap-2.5 p-3 rounded-2xl bg-white/[0.04] border border-white/10">
-                    <span className="w-9 h-9 rounded-xl bg-cyan-400/15 border border-cyan-300/20 grid place-items-center flex-shrink-0">
-                      <Clock3 className="w-4 h-4 text-cyan-200" />
+                  <div className="flex items-center gap-2.5 p-3 rounded-2xl bg-white/[0.03] border border-[#25272A]">
+                    <span className="w-9 h-9 rounded-xl bg-[#FF6A00]/10 border border-[#FF6A00]/25 grid place-items-center flex-shrink-0">
+                      <Clock3 className="w-4 h-4 text-[#FF8A35]" />
                     </span>
                     <span>
-                      <span className="block text-xs font-semibold text-white">24h reply</span>
-                      <span className="block text-[11px] text-muted-foreground">Fast response</span>
+                      <span className="block text-xs font-semibold text-[#F5F3F0]">24h reply</span>
+                      <span className="block text-[11px] text-[#929397]">Fast response</span>
                     </span>
                   </div>
-                  <div className="flex items-center gap-2.5 p-3 rounded-2xl bg-white/[0.04] border border-white/10">
-                    <span className="w-9 h-9 rounded-xl bg-emerald-400/15 border border-emerald-300/20 grid place-items-center flex-shrink-0">
-                      <ShieldCheck className="w-4 h-4 text-emerald-200" />
+                  <div className="flex items-center gap-2.5 p-3 rounded-2xl bg-white/[0.03] border border-[#25272A]">
+                    <span className="w-9 h-9 rounded-xl bg-[#FF6A00]/10 border border-[#FF6A00]/25 grid place-items-center flex-shrink-0">
+                      <ShieldCheck className="w-4 h-4 text-[#FF8A35]" />
                     </span>
                     <span>
-                      <span className="block text-xs font-semibold text-white">Private</span>
-                      <span className="block text-[11px] text-muted-foreground">No spam, ever</span>
+                      <span className="block text-xs font-semibold text-[#F5F3F0]">Private</span>
+                      <span className="block text-[11px] text-[#929397]">No spam, ever</span>
                     </span>
                   </div>
                 </motion.div>
@@ -449,7 +449,7 @@ export default function Contact() {
                   <button
                     type="button"
                     onClick={closeSuccessModal}
-                    className="neon-btn shimmer flex-1 inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-gradient-to-r from-cyan-500 via-violet-600 to-fuchsia-600 text-white text-sm font-semibold shadow-[0_12px_40px_rgba(123,47,247,0.35)] hover:brightness-110 transition-all focus-ring"
+                    className="neon-btn shimmer flex-1 inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full bg-gradient-to-r from-[#FF6A00] to-[#FF8A35] text-[#0B0B0C] text-sm font-semibold shadow-[0_12px_40px_rgba(255,106,0,0.22)] hover:brightness-110 transition-all focus-ring"
                   >
                     <Send className="w-4 h-4" />
                     Send another message
@@ -457,7 +457,7 @@ export default function Contact() {
                   <button
                     type="button"
                     onClick={closeSuccessModal}
-                    className="px-6 py-3.5 rounded-full text-sm font-semibold text-muted-foreground hover:text-white bg-white/[0.04] border border-white/10 hover:border-white/25 hover:bg-white/[0.08] transition-all focus-ring"
+                    className="px-6 py-3.5 rounded-full text-sm font-semibold text-[#929397] hover:text-[#F5F3F0] bg-white/[0.03] border border-[#25272A] hover:border-[#FF6A00]/30 hover:bg-white/[0.06] transition-all focus-ring"
                   >
                     Close
                   </button>

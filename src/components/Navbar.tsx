@@ -52,7 +52,7 @@ export default function Navbar() {
     <>
       <motion.div
         style={{ scaleX }}
-        className="fixed top-0 left-0 right-0 h-[2px] origin-left z-[60] bg-gradient-to-r from-cyan-400 via-violet-500 to-pink-500"
+        className="fixed top-0 left-0 right-0 h-[2px] origin-left z-[60] bg-gradient-to-r from-[#FF6A00] via-[#FF8A35] to-[#FFB067]"
       />
 
       <motion.header
@@ -61,23 +61,23 @@ export default function Navbar() {
         transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
           isScrolled
-            ? "bg-[#080b14]/85 backdrop-blur-xl border-b border-white/[0.07] shadow-[0_8px_40px_rgba(0,0,0,0.5),0_0_30px_rgba(0,212,255,0.06)]"
-            : "bg-gradient-to-b from-[#080b14]/70 to-transparent border-b border-transparent"
+            ? "bg-[#08090B]/85 backdrop-blur-xl border-b border-[#25272A] shadow-[0_8px_40px_rgba(0,0,0,0.5),0_0_30px_rgba(255,106,0,0.05)]"
+            : "bg-gradient-to-b from-[#08090B]/80 to-transparent border-b border-transparent"
         }`}
       >
-        {/* neon hairline */}
-        <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-cyan-400/40 via-violet-500/30 to-transparent" />
+        {/* warm hairline */}
+        <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#FF6A00]/40 to-transparent" />
         <div className="mx-auto max-w-7xl px-5 sm:px-8 h-[68px] flex items-center justify-between gap-4">
           {/* Minimalist logo left */}
           <button onClick={() => scrollTo("hero")} className="flex items-center gap-3 group focus-ring rounded-lg" aria-label="Go to home">
-            <span className="w-9 h-9 rounded-lg bg-gradient-to-br from-cyan-400 to-violet-600 grid place-items-center font-space font-bold text-white text-sm shadow-[0_0_20px_rgba(0,212,255,0.45)] border border-white/20">
+            <span className="w-9 h-9 rounded-lg bg-gradient-to-br from-[#FF6A00] to-[#C24E00] grid place-items-center font-serif font-bold text-[#0B0B0C] text-sm shadow-[0_0_20px_rgba(255,106,0,0.35)] border border-[#FF8A35]/40">
               V
             </span>
             <span className="text-left leading-none">
-              <span className="block font-space font-semibold tracking-tight text-[15px] text-white">
+              <span className="block font-serif font-semibold tracking-tight text-[15px] text-[#F5F3F0]">
                 {personalInfo.name.split(" ")[0]} <span className="gradient-text">{personalInfo.name.split(" ").slice(1).join(" ")}</span>
               </span>
-              <span className="block text-[10px] font-jetbrains tracking-[0.2em] uppercase text-muted-foreground mt-0.5">
+              <span className="block text-[10px] font-medium tracking-[0.18em] uppercase text-[#66686C] mt-0.5">
                 Full Stack Dev
               </span>
             </span>
@@ -94,7 +94,7 @@ export default function Navbar() {
                   onClick={() => scrollTo(id)}
                   data-active={isActive}
                   className={`nav-neon text-[13.5px] font-medium tracking-wide pb-1 transition-colors focus-ring rounded ${
-                    isActive ? "text-white" : "text-muted-foreground hover:text-white"
+                    isActive ? "text-[#FF8A35]" : "text-[#929397] hover:text-[#F5F3F0]"
                   }`}
                 >
                   {link.name}
@@ -110,13 +110,13 @@ export default function Navbar() {
                 e.preventDefault()
                 scrollTo("contact")
               }}
-              className="neon-btn hidden md:inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-gradient-to-r from-cyan-500/15 to-violet-500/15 text-white text-[13px] font-medium hover:from-cyan-500/25 hover:to-violet-500/25 transition-all focus-ring"
+              className="neon-btn hidden md:inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-[#FF6A00]/10 text-[#F5F3F0] text-[13px] font-medium hover:bg-[#FF6A00]/15 transition-all focus-ring"
             >
-              Let&apos;s talk <ArrowUpRight className="w-3.5 h-3.5" />
+              Let&apos;s talk <ArrowUpRight className="w-3.5 h-3.5 text-[#FF8A35]" />
             </a>
             <button
               type="button"
-              className="lg:hidden w-10 h-10 rounded-xl bg-white/[0.06] border border-white/[0.08] grid place-items-center text-foreground hover:bg-white/[0.1] transition-colors focus-ring"
+              className="lg:hidden w-10 h-10 rounded-xl bg-[#121416] border border-[#25272A] grid place-items-center text-[#F5F3F0] hover:border-[#FF6A00]/40 transition-colors focus-ring"
               onClick={() => setIsMobileMenuOpen((v) => !v)}
               aria-label={isMobileMenuOpen ? "Close menu" : "Open menu"}
               aria-expanded={isMobileMenuOpen}
@@ -130,15 +130,15 @@ export default function Navbar() {
       <AnimatePresence>
         {isMobileMenuOpen && (
           <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="fixed inset-0 z-40 lg:hidden">
-            <div className="absolute inset-0 bg-background/60 backdrop-blur-xl" onClick={() => setIsMobileMenuOpen(false)} />
+            <div className="absolute inset-0 bg-[#08090B]/70 backdrop-blur-xl" onClick={() => setIsMobileMenuOpen(false)} />
             <motion.div
               initial={{ y: -12, opacity: 0, scale: 0.98 }}
               animate={{ y: 0, opacity: 1, scale: 1 }}
               exit={{ y: -12, opacity: 0, scale: 0.98 }}
               transition={{ type: "spring", damping: 24, stiffness: 220 }}
-              className="absolute top-[80px] left-4 right-4 rounded-[24px] glass-strong p-6 shadow-[0_20px_60px_rgba(0,0,0,0.5)] border border-white/10 overflow-hidden"
+              className="absolute top-[80px] left-4 right-4 rounded-[24px] glass-strong p-6 shadow-[0_20px_60px_rgba(0,0,0,0.55)] border border-[#25272A] overflow-hidden"
             >
-              <div className="absolute -top-24 -right-24 w-72 h-72 bg-primary/10 rounded-full blur-[50px] pointer-events-none" />
+              <div className="absolute -top-24 -right-24 w-72 h-72 bg-[#FF6A00]/10 rounded-full blur-[50px] pointer-events-none" />
               <div className="flex flex-col gap-1 relative">
                 {navLinks.map((link, i) => (
                   <motion.button
@@ -148,7 +148,7 @@ export default function Navbar() {
                     animate={{ opacity: 1, x: 0 }}
                     transition={{ delay: i * 0.04 }}
                     className={`text-left px-4 py-3 rounded-xl text-[15px] font-medium flex items-center justify-between group focus-ring ${
-                      active === link.href.slice(1) ? "bg-foreground text-background" : "hover:bg-white/[0.06] text-foreground"
+                      active === link.href.slice(1) ? "bg-[#FF6A00] text-[#0B0B0C]" : "hover:bg-white/[0.04] text-[#F5F3F0]"
                     }`}
                   >
                     {link.name}
@@ -157,7 +157,7 @@ export default function Navbar() {
                 ))}
                 <a
                   href={`mailto:${personalInfo.email}`}
-                  className="mt-3 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-gradient-to-r from-cyan-500 to-violet-600 text-white font-medium shadow-[0_8px_24px_rgba(0,212,255,0.25)] text-sm"
+                  className="mt-3 inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-gradient-to-r from-[#FF6A00] to-[#FF8A35] text-[#0B0B0C] font-semibold shadow-[0_8px_24px_rgba(255,106,0,0.22)] text-sm"
                 >
                   {personalInfo.email}
                 </a>

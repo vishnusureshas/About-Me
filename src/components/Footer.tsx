@@ -6,25 +6,25 @@ import { personalInfo } from "@/lib/data"
 export default function Footer() {
   const year = new Date().getFullYear()
   return (
-    <footer className="relative overflow-hidden bg-[#04060d]">
-      <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-cyan-400 via-violet-500 to-transparent opacity-80" />
-      <div className="absolute -top-32 left-1/2 -translate-x-1/2 w-[900px] h-[280px] bg-gradient-to-r from-cyan-500/10 via-violet-600/12 to-pink-500/10 blur-[70px] rounded-full pointer-events-none" />
+    <footer className="relative overflow-hidden bg-[#08090B]">
+      <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-[#FF6A00] to-transparent opacity-80" />
+      <div className="absolute -top-32 left-1/2 -translate-x-1/2 w-[900px] h-[280px] bg-gradient-to-r from-[#FF6A00]/10 via-[#FF8A35]/[0.07] to-transparent blur-[70px] rounded-full pointer-events-none" />
 
       <div className="container mx-auto px-6 relative">
         <div className="mt-10 rounded-[28px] opaque-glass protrude p-7 sm:p-9 flex flex-col lg:flex-row lg:items-center gap-7 overflow-hidden">
-          <div className="absolute inset-x-12 top-0 h-[2px] bg-gradient-to-r from-cyan-400 via-violet-500 to-pink-500 opacity-70" />
+          <div className="absolute inset-x-12 top-0 h-[2px] bg-gradient-to-r from-[#FF6A00] via-[#FF8A35] to-transparent opacity-70" />
           <div className="flex items-start gap-4 flex-1">
-            <span className="w-12 h-12 rounded-2xl bg-gradient-to-br from-cyan-400 via-violet-500 to-fuchsia-500 grid place-items-center border border-white/20 shadow-[0_10px_30px_rgba(0,212,255,0.3)] flex-shrink-0">
-              <Code2 className="w-5 h-5 text-white" />
+            <span className="w-12 h-12 rounded-2xl bg-gradient-to-br from-[#FF6A00] to-[#C24E00] grid place-items-center border border-[#FF8A35]/30 shadow-[0_10px_30px_rgba(255,106,0,0.22)] flex-shrink-0">
+              <Code2 className="w-5 h-5 text-[#0B0B0C]" />
             </span>
             <div>
-              <p className="inline-flex items-center gap-1.5 text-[11px] font-jetbrains tracking-[0.2em] uppercase text-cyan-200/80">
+              <p className="inline-flex items-center gap-1.5 text-[11px] font-medium tracking-[0.2em] uppercase text-[#FF8A35]/90">
                 <Sparkles className="w-3.5 h-3.5" /> Have an idea in mind?
               </p>
-              <p className="mt-1 font-space font-bold text-xl sm:text-2xl text-white tracking-tight">
+              <p className="mt-1 font-serif font-bold text-xl sm:text-2xl text-[#F5F3F0] tracking-tight">
                 Let&apos;s turn it into <span className="gradient-text">something great</span>
               </p>
-              <p className="mt-1.5 text-sm text-muted-foreground max-w-lg">
+              <p className="mt-1.5 text-sm text-[#929397] max-w-lg">
                 {personalInfo.title} — {personalInfo.tagline}
               </p>
             </div>
@@ -36,15 +36,15 @@ export default function Footer() {
                 { href: personalInfo.social.linkedin, icon: Linkedin, label: "LinkedIn" },
                 { href: personalInfo.social.leetcode, icon: Code2, label: "LeetCode" },
               ].map(({ href, icon: Icon, label }) => (
-                <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={label} className="illum-tile w-11 h-11 rounded-2xl grid place-items-center focus-ring">
-                  <Icon className="w-[18px] h-[18px] text-white" />
+                <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={label} className="illum-tile group w-11 h-11 rounded-2xl grid place-items-center focus-ring">
+                  <Icon className="w-[18px] h-[18px] text-[#929397] group-hover:text-[#FF8A35] transition-colors" />
                 </a>
               ))}
             </div>
             <a
               href="#contact"
               onClick={(e) => { e.preventDefault(); document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" }) }}
-              className="neon-btn inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-cyan-500 to-violet-600 text-white text-sm font-semibold focus-ring whitespace-nowrap"
+              className="neon-btn inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-[#FF6A00] to-[#FF8A35] text-[#0B0B0C] text-sm font-semibold focus-ring whitespace-nowrap"
             >
               Start a project <ArrowUpRight className="w-4 h-4" />
             </a>
@@ -52,16 +52,16 @@ export default function Footer() {
         </div>
 
         <div className="py-7 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs">
-          <p className="text-muted-foreground text-center sm:text-left inline-flex items-center gap-1.5 flex-wrap justify-center">
-            © {year} Crafted with <Heart className="w-3 h-3 text-pink-400 fill-pink-400 drop-shadow-[0_0_8px_rgba(255,74,149,0.8)]" /> by {personalInfo.name}
-            <span className="hidden sm:inline text-muted-foreground/50">•</span>
-            <span className="font-jetbrains text-muted-foreground/70">{personalInfo.email}</span>
+          <p className="text-[#929397] text-center sm:text-left inline-flex items-center gap-1.5 flex-wrap justify-center">
+            © {year} Crafted with <Heart className="w-3 h-3 text-[#FF6A00] fill-[#FF6A00] drop-shadow-[0_0_8px_rgba(255,106,0,0.6)]" /> by {personalInfo.name}
+            <span className="hidden sm:inline text-[#66686C]">•</span>
+            <span className="text-[#66686C]">{personalInfo.email}</span>
           </p>
-          <div className="flex items-center gap-4 font-jetbrains tracking-wide text-muted-foreground">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-400/10 border border-emerald-300/20 text-emerald-200">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-300 animate-pulse" /> Operational
+          <div className="flex items-center gap-4 tracking-wide text-[#929397]">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FF6A00]/10 border border-[#FF6A00]/20 text-[#FF8A35]">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#FF8A35] animate-pulse" /> Operational
             </span>
-            <span>Calicut, IN</span>
+            <span className="text-[#66686C]">Calicut, IN</span>
           </div>
         </div>
       </div>

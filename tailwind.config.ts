@@ -16,10 +16,13 @@ const config: Config = {
     },
     extend: {
       fontFamily: {
-        orbitron: ["var(--font-orbitron)", "sans-serif"],
-        inter: ["var(--font-inter)", "sans-serif"],
-        jetbrains: ["var(--font-jetbrains)", "monospace"],
-        space: ["var(--font-space)", "sans-serif"],
+        sans: ["var(--font-inter)", "Inter", "system-ui", "sans-serif"],
+        inter: ["var(--font-inter)", "Inter", "system-ui", "sans-serif"],
+        serif: ["var(--font-playfair)", "Playfair Display", "Georgia", "serif"],
+        display: ["var(--font-playfair)", "Playfair Display", "Georgia", "serif"],
+        // Legacy utility names remapped to the new typography system
+        space: ["var(--font-playfair)", "Playfair Display", "Georgia", "serif"],
+        jetbrains: ["var(--font-inter)", "Inter", "system-ui", "sans-serif"],
       },
       colors: {
         border: "hsl(var(--border))",
@@ -27,6 +30,17 @@ const config: Config = {
         ring: "hsl(var(--ring))",
         background: "hsl(var(--background))",
         foreground: "hsl(var(--foreground))",
+        night: "#08090B",
+        charcoal: "#111315",
+        panel: "#121416",
+        line: "#25272A",
+        ember: {
+          DEFAULT: "#FF6A00",
+          soft: "#FF8A35",
+        },
+        ivory: "#F5F3F0",
+        silver: "#929397",
+        ash: "#66686C",
         primary: {
           DEFAULT: "hsl(var(--primary))",
           foreground: "hsl(var(--primary-foreground))",
@@ -62,8 +76,8 @@ const config: Config = {
         sm: "calc(var(--radius) - 4px)",
       },
       boxShadow: {
-        premium: "0 0 0 1px rgba(255,255,255,0.06), 0 20px 60px rgba(0,0,0,0.45), 0 0 40px rgba(0,212,255,0.12)",
-        soft: "0 8px 32px rgba(0,0,0,0.24), inset 0 1px 0 rgba(255,255,255,0.06)",
+        premium: "0 0 0 1px rgba(255,255,255,0.04), 0 20px 60px rgba(0,0,0,0.5), 0 0 40px rgba(255,106,0,0.08)",
+        soft: "0 8px 32px rgba(0,0,0,0.35), inset 0 1px 0 rgba(255,255,255,0.05)",
       },
       animation: {
         float: "float 6s ease-in-out infinite",
@@ -84,8 +98,8 @@ const config: Config = {
           "100%": { backgroundPosition: "0% 50%" },
         },
         glow: {
-          from: { boxShadow: "0 0 5px rgba(0, 212, 255, 0.3)" },
-          to: { boxShadow: "0 0 30px rgba(0, 212, 255, 0.6), 0 0 60px rgba(123, 47, 247, 0.3)" },
+          from: { boxShadow: "0 0 5px rgba(255, 106, 0, 0.25)" },
+          to: { boxShadow: "0 0 30px rgba(255, 106, 0, 0.5), 0 0 60px rgba(255, 138, 53, 0.2)" },
         },
         shimmer: {
           "0%": { transform: "translateX(-100%)" },
