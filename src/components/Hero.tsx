@@ -1,7 +1,7 @@
 "use client"
 
 import { motion } from "framer-motion"
-import { Mail, MapPin, Github, Linkedin, Code2, ArrowRight, Sparkles, Copy, Check, Download } from "lucide-react"
+import { Mail, MapPin, Github, Linkedin, Code2, ArrowRight, Copy, Check, Download } from "lucide-react"
 import { personalInfo } from "@/lib/data"
 import { useEffect, useState } from "react"
 
@@ -136,15 +136,6 @@ export default function Hero() {
                   </div>
                 </div>
               </div>
-
-              <motion.div
-                className="absolute -bottom-4 left-1/2 -translate-x-1/2 hidden sm:flex items-center gap-2 px-4 py-2 rounded-full glass-strong border border-[#25272A] text-xs whitespace-nowrap"
-                animate={{ y: [0, -6, 0] }}
-                transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-              >
-                <Sparkles className="w-3.5 h-3.5 text-[#FF8A35]" />
-                <span className="text-[#929397]">React • Node • Postgres • AWS</span>
-              </motion.div>
             </div>
           </motion.div>
 

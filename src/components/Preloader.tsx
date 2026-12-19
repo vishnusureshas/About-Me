@@ -2,13 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react"
 import { motion, AnimatePresence } from "framer-motion"
-import { Check, Loader2, FastForward } from "lucide-react"
-
-const STEPS = [
-  { label: "Loading assets", at: 28 },
-  { label: "Composing interface", at: 62 },
-  { label: "Igniting visuals", at: 92 },
-]
+import { FastForward } from "lucide-react"
 
 function statusFor(progress: number) {
   if (progress >= 100) return "Ready"
@@ -179,34 +173,10 @@ export default function Preloader() {
                 </div>
               </div>
 
-              {/* Minimal checklist */}
-              <ul className="mt-7 w-full max-w-[280px] space-y-2.5 border-t border-[#25272A] pt-6 text-left">
-                {STEPS.map(({ label, at }) => {
-                  const done = progress >= at
-                  const active = !done && progress >= at - 28
-                  return (
-                    <li key={label} className="flex items-center gap-2.5 text-[12px]">
-                      <span
-                        className={`grid h-[18px] w-[18px] place-items-center rounded-full border transition-all duration-300 ${
-                          done
-                            ? "border-[#FF6A00]/45 bg-[#FF6A00]/10 text-[#FF8A35]"
-                            : "border-[#25272A] bg-white/[0.02] text-transparent"
-                        }`}
-                      >
-                        {done ? <Check className="h-2.5 w-2.5" /> : active ? <Loader2 className="h-2.5 w-2.5 animate-spin text-[#FF8A35]" /> : null}
-                      </span>
-                      <span className={`transition-colors ${done ? "text-[#F5F3F0]/85" : active ? "text-[#F5F3F0]/60" : "text-[#66686C]"}`}>
-                        {label}
-                      </span>
-                    </li>
-                  )
-                })}
-              </ul>
-
               {/* Skip */}
               <button
                 onClick={finish}
-                className="mt-7 inline-flex items-center gap-2 rounded-full px-4 py-2 text-[10px] font-medium uppercase tracking-[0.24em] text-[#929397] transition-colors hover:text-[#FF8A35] focus-ring"
+                className="mt-8 inline-flex items-center gap-2 rounded-full px-4 py-2 text-[10px] font-medium uppercase tracking-[0.24em] text-[#929397] transition-colors hover:text-[#FF8A35] focus-ring"
               >
                 <FastForward className="h-3.5 w-3.5" /> Skip intro
               </button>
